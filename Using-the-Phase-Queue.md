@@ -1,0 +1,7 @@
+The Phase queue lets you chain together different trial configurations and advance automatically between them. If you set any Phase Progression conditions, the program will automatically attempt to advance to the next Phase when those conditions are met.
+
+On the toolbar, click Edit > Queue to bring up the Phase Queue selector. Select a number and press "OK" to accept. The numbers represent positions in a queue of Phase configurations, with 0 being the first Phase in the queue, 1 being the second, and so on. If the position you selected does not have a Phase currently saved to it, your current Phase configuration will be saved to that position. If the selected position already has a Phase saved to it, your current Phase configuration will be overwritten by the configuration saved to that position.
+
+So for example, if you had three configuration files, A, B, and C, that you wanted to queue in that order, you would first load file A, then use the Phase Queue selector and select position 0. Then load file B and select position 1, and finally load file C and select position 2.
+
+To move between Phases in the queue, use Phase > Next / Previous on the toolbar. Doing so will overwrite your current Phase configuration with the one saved to the adjacent queue position. So, for example, after loading files A, B, and C, into the queue, you would be at queue position 2. Click Phase > Previous twice to move back to the beginning of the queue.
