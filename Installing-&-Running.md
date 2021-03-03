@@ -1,11 +1,12 @@
-## Windows
+## Installing
+### Windows
 1. Download the .zip file containing the source code and build files.
 2. Extract to an accessible location using your preferred file archiver tool.
 3. In the file explorer, navigate to the program executable. For example:
     > <path to extracted zip>/GamblingTask-main/GamblingTask-main/Gambling Task/bin/Debug
-4. Run the executable file as you would any other.
+4. Start the program by running the executable file as you would any other on Windows.
 
-## Raspbian/Linux
+### Raspbian/Linux
 To install and run on a Linux machine, such as a Raspberry Pi:
 1. Download the .zip file containing the source code and build files.
 2. Extract to an accessible location using your preferred file archiver tool.
@@ -17,3 +18,6 @@ To install and run on a Linux machine, such as a Raspberry Pi:
     > cd <path to extracted zip>/GamblingTask-main/GamblingTask-main/Gambling Task/bin/Debug
 5. If Mono was installed correctly, you should be able to start the program by using the command:
     > mono "Gambling Task.exe"
+
+## Running
+On the toolbar, click Phase > Start/Stop to begin running trials with the current settings, or to stop the currently running trials.
