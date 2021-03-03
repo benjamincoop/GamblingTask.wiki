@@ -1,5 +1,3 @@
-# User Information
-***
 * Introduction
 * Installing & Running
 * Configuring Options
