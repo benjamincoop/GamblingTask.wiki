@@ -32,5 +32,5 @@ For the Dispenser script to execute correctly, run the following commands to ins
 
 Note that some of these installations may take a long time to complete.
 
-## Running
+## Enabling Toolbar
 The toolbar is hidden by default. Press 'alt' to show or hide the toolbar. Note that remote control is disabled when the toolbar is unhidden. Re-enabling remote control may require program restart.
