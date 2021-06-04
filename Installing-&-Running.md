@@ -21,10 +21,15 @@ To install and run on a Linux machine, such as a Raspberry Pi:
 ### Setting up Dispenser
 For the Dispenser script to execute correctly, run the following commands to install necessary dependencies:
 > cd ~
+
 > sudo pip install --upgrade adafruit-python-shell
+
 > wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/raspi-blinka.py
+
 > sudo python raspi-blinka.py
+
 > sudo pip install adafruit-circuitpython-motorkit
+
 Note that some of these installations may take a long time to complete.
 
 ## Running
