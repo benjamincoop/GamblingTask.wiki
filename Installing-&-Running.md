@@ -18,7 +18,7 @@ To install and run on a Linux machine, such as a Raspberry Pi:
 5. If Mono was installed correctly, you should be able to start the program by using the command:
     > mono "Gambling Task.exe"
 
-### Setting up Dispenser
+### Dispenser Installation
 For the Dispenser script to execute correctly, run the following commands to install necessary dependencies:
 > cd ~
 
