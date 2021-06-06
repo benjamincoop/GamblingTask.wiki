@@ -1,0 +1,1 @@
+![](https://github.com/benjamincoop/GamblingTask/raw/main/wiring_diagram.png)
