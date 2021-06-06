@@ -4,3 +4,4 @@
 * [Configuring Options](https://github.com/benjamincoop/GamblingTask/wiki/Configuring-Options)
 * [Using the Phase Queue](https://github.com/benjamincoop/GamblingTask/wiki/Using-the-Phase-Queue)
 * [Collecting Data](https://github.com/benjamincoop/GamblingTask/wiki/Collecting-Data)
+* [Controlling Remotely](https://github.com/benjamincoop/GamblingTask/wiki/Remote-Control-Program)
